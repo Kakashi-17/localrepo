@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Gopi Prajapati</title>
+
+<style>
+/* ------------------- GLOBAL ------------------- */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter", sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Background Canvas */
+#bgCanvas{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+    background:#0a0a0a;
+}
+
+/* ------------------- NAVBAR ------------------- */
+nav{
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+    width:80%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    border-radius:20px;
+    backdrop-filter:blur(12px);
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    z-index:99;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#00eaff;
+}
+
+/* ------------------- HERO ------------------- */
+section{
+    padding:80px 10%;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.hero-text h1{
+    font-size:3.8rem;
+    line-height:1.1;
+}
+
+.hero-text p{
+    margin-top:20px;
+    font-size:1.1rem;
+    color:#ccc;
+}
+
+.btn{
+    margin-top:30px;
+    display:inline-block;
+    padding:12px 26px;
+    border-radius:10px;
+    background:#00eaff;
+    color:#000;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.hero-img img{
+    width:420px;
+    border-radius:20px;
+    filter:drop-shadow(0 0 20px #00eaff);
+}
+
+/* ------------------- ABOUT ------------------- */
+.about{
+    display:flex;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:320px;
+    border-radius:20px;
+}
+
+.about p{
+    color:#ddd;
+    line-height:1.6;
+}
+
+/* ------------------- PROJECTS ------------------- */
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:30px;
+}
+
+.project{
+    background:#111;
+    border-radius:18px;
+    padding:20px;
+    border:1px solid rgba(255,255,255,0.1);
+    transition:0.4s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+    border-color:#00eaff;
+}
+
+.project img{
+    width:100%;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+/* ------------------- CONTACT ------------------- */
+.contact input, .contact textarea{
+    width:100%;
+    padding:14px;
+    margin-top:10px;
+    background:#111;
+    border:none;
+    border-radius:10px;
+    color:white;
+}
+
+.contact button{
+    padding:12px 25px;
+    margin-top:20px;
+    border:none;
+    background:#00eaff;
+    color:#000;
+    font-weight:600;
+    border-radius:10px;
+}
+
+/* ------------------- FOOTER ------------------- */
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    color:#777;
+}
+
+/* ------------------- SCROLL REVEAL ------------------- */
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.7s;
+}
+
+.reveal.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Live Animated Background Canvas -->
+<canvas id="bgCanvas"></canvas>
+
+<!-- ------------------- NAV ------------------- -->
+<nav>
+    <h2>Gopi Prajapati</h2>
+    <div>
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- ------------------- HERO ------------------- -->
+<section class="hero" id="hero">
+    <div class="hero-text reveal">
+        <h1>Hello, I'm <span style="color:#00eaff;">Gopi Prajapati</span></h1>
+        <p>A Data Engineer & data manager, clean digital experiences.</p>
+        <a class="btn" href="#projects">View Projects</a>
+    </div>
+    <div class="hero-img reveal">
+        <img src="https://cdn.prod.website-files.com/64fef88ee8b22d3d21b715a2/657c2bfd9d07f76a47c70ce8_64c0dfda42c1ee625bb4640c_Blog%2520image%2520(1).webp" alt="profile">
+    </div>
+</section>
+
+<!-- ------------------- ABOUT ------------------- -->
+<section class="about" id="about">
+    <img src="https://i.imgur.com/9QbQGZp.jpg" alt="about img" class="reveal">
+    <div class="reveal">
+        <h2>About Me</h2>
+        <p>
+           I specialize in front-end development, creating immersive and intuitive  
+           user interfaces. My focus is on performance, accessibility, and modern  
+           responsive design. I love bringing digital ideas to life with clean code  
+           and smooth animations.
+        </p>
+    </div>
+</section>
+
+<!-- ------------------- PROJECTS ------------------- -->
+<section id="projects">
+    <h2 class="reveal">Projects</h2>
+
+    <div class="projects-grid">
+        <div class="project reveal">
+            <img src="https://i.imgur.com/cixqD3r.jpeg">
+            <h3>Project One</h3>
+            <p>Modern landing page with animations.</p>
+        </div>
+        <div class="project reveal">
+            <img src="https://i.imgur.com/Zws7pPJ.jpeg">
+            <h3>Project Two</h3>
+            <p>Business dashboard with charts & metrics.</p>
+        </div>
+        <div class="project reveal">
+            <img src="https://i.imgur.com/PpF4alX.jpeg">
+            <h3>Project Three</h3>
+            <p>Personal branding website.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ------------------- CONTACT ------------------- -->
+<section id="contact">
+    <h2 class="reveal">Contact Me</h2>
+    <form class="contact reveal">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Message"></textarea>
+        <button>Send Message</button>
+    </form>
+</section>
+
+<!-- ------------------- FOOTER ------------------- -->
+<footer>
+    © 2025 Gopi Prajapati — All Rights Reserved.
+</footer>
+
+
+<!-- ------------------- SCROLL REVEAL JS ------------------- -->
+<script>
+const observer = new IntersectionObserver(entries =>{
+  entries.forEach(entry =>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+    }
+  });
+},{ threshold:0.2 });
+
+document.querySelectorAll('.reveal')
+.forEach(e => observer.observe(e));
+</script>
+
+<!-- ------------------- LIVE CURSOR BACKGROUND JS ------------------- -->
+<script>
+const canvas = document.getElementById("bgCanvas");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let mouse = { x: null, y: null };
+const particles = [];
+
+window.addEventListener("mousemove", e => {
+    mouse.x = e.x;
+    mouse.y = e.y;
+});
+
+class Particle {
+    constructor(){
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 4 + 1;
+        this.speedX = Math.random() * 1 - 0.5;
+        this.speedY = Math.random() * 1 - 0.5;
+    }
+
+    draw(){
+        ctx.fillStyle = "rgba(0, 234, 255, 0.7)";
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+    }
+
+    update(){
+        this.x += this.speedX;
+        this.y += this.speedY;
+
+        // Cursor attraction effect
+        let dx = mouse.x - this.x;
+        let dy = mouse.y - this.y;
+        let dist = Math.sqrt(dx*dx + dy*dy);
+
+        if(dist < 120){
+            this.x -= dx / 20;
+            this.y -= dy / 20;
+        }
+
+        this.draw();
+    }
+}
+
+function init(){
+    for(let i = 0; i < 120; i++){
+        particles.push(new Particle());
+    }
+}
+
+function animate(){
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => p.update());
+    requestAnimationFrame(animate);
+}
+
+init();
+animate();
+</script>
+
+</body>
+</html>
