@@ -19,14 +19,21 @@
 
 # print("-----GAME OVER-----")
 
-a = int(input("Enter your age : "))
-print("your age is : ", a)
+# a = int(input("Enter your age : "))
+# print("your age is : ", a)
 
-print(a>18)
-print(a<=18)
-print(a==18)
-print(a!=18)
-if(a>18):
-    print("You can drive..")
+# print(a>18)
+# print(a<=18)
+# print(a==18)
+# print(a!=18)
+# if(a>18):
+#     print("You can drive..")
+# else:
+#     print("you cannot drive")
+
+
+a = int(input("Enter a number: ")
+if(a%2==0):
+        print("The number is even", a)
 else:
-    print("you cannot drive")
+    print("The number is odd", a)
