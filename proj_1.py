@@ -20,17 +20,17 @@ print("-----GAME OVER-----")
 
 
 
-# a = int(input("Enter your age : "))
-# print("your age is : ", a)
+a = int(input("Enter your age : "))
+print("your age is : ", a)
 
-# print(a>18)
-# print(a<=18)
-# print(a==18)
-# print(a!=18)
-# if(a>18):
-#     print("You can drive..")
-# else:
-#     print("you cannot drive")
+print(a>18)
+print(a<=18)
+print(a==18)
+print(a!=18)
+if(a>18):
+    print("You can drive..")
+else:
+    print("you cannot drive")
 
 
 # a = int(input("Enter a number: ")
