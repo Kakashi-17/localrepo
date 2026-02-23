@@ -61,3 +61,6 @@ if __name__ == "__main__":
         high_values = list(processor.filtered(0.5))
         logging.info(f"Filtered {len(high_values)} points > 0.5")
 
+
+print("Gopi Prajapati")
+
