@@ -1,3 +1,4 @@
+#character class 
 class Character:
     def __init__(self, name, region, element, weapon, talents=None, recommended_build=None):
         self.name = name
