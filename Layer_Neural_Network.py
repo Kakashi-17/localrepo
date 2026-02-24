@@ -7,3 +7,4 @@ print("my minor is al/ml with statistics")
 print("i am currently working on project called recommendation system")
 
 print("tool list")
+print("1st pandas")
