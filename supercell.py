@@ -70,7 +70,7 @@
 # info = clash_of_clans(spells_name)
 
 #ignore this part (time pass)
-
+#print(Gopi Prajapati")
 
 # SUPERCELL PROJECT USING OOPS METHOD 
 class Spell:
