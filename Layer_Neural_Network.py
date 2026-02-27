@@ -15,3 +15,10 @@ print("2nd django")
 text = input("Enter a string: ")
 print("reversed:", text[::-1])
 
+#2. Fibonacci Series (First N Numbers)
+n = int(input("Enter n: "))
+a, b = 0, 1
+
+for _ in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
