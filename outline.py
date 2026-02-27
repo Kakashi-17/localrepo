@@ -6,8 +6,10 @@ print(result)
 
 print("Gopi Prajapati")
 
+#this is time pass
 
 class Calc:
   def __init__(self, name, age):
     self.name = name
     self.age = age
+
