@@ -10,3 +10,8 @@ print("tool list")
 print("1st pandas")
 
 print("2nd django")
+
+#1. reverse a string 
+text = input("Enter a string: ")
+print("reversed:", text[::-1])
+
